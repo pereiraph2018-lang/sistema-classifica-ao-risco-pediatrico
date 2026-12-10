@@ -58,6 +58,20 @@ O Administrador terá acesso às funcionalidades de gerenciamento de usuários, 
 
 **Observação:** A seleção da classificação de risco é realizada manualmente pelo profissional. Os parâmetros e regras cadastrados servem para a configuração do sistema, mas não realizam classificação automática nem substituem a avaliação profissional.
 
+## 🔑 Acesso ao Sistema (Demonstração)
+
+O sistema possui dois perfis de acesso, com permissões diferentes para cada tipo de usuário.
+
+### 👨‍⚕️ Enfermeiro
+- **Usuário:** `enfermeiro`
+- **Senha:** `enf12345`
+
+### ⚙️ Administrador
+- **Usuário:** `administrador`
+- **Senha:** `admin12345`
+
+**Observação:** As credenciais são fictícias e foram criadas exclusivamente para fins acadêmicos e demonstração do projeto.
+
 ## Acesso ao Sistema
 
 [https://classificacao-risco-mylj.onrender.com/](https://classificacao-risco-mylj.onrender.com/)
